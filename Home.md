@@ -8,11 +8,12 @@
 
 ### yaourt
 * Check command : ``/usr/bin/yaourt -Qqu -a``
-* Update command : ``gnome-terminal -e 'sh -c  "sudo yaourt -Syu -a ; echo Done - Press enter to exit; read" '``
+* Update command : ``gnome-terminal -e 'sh -c  "yaourt -Syu -a ; echo Done - Press enter to exit; read" '``
 
 ## pacaur
 * Check command : ``/bin/sh -c "/usr/bin/checkupdates && /usr/bin/pacaur -Qqu -a"``
-* Update command : __(to be completed, help wanted)__
+* Update command : ``gnome-terminal -e 'sh -c  "pacaur -Syu ; echo Done - Press enter to exit; read" '``
+* Update command (with terminator) : ``terminator -e 'pacaur -Syu ; echo Done - Press enter to exit; read '``
 
 ## Support for other distros than Arch
 
