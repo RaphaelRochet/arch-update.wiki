@@ -10,10 +10,15 @@
 * Check command : ``/bin/sh -c "(/usr/bin/checkupdates; /usr/bin/yaourt -Qqu -a) | sort -u -t' ' -k1,1"``
 * Update command : ``gnome-terminal -e 'sh -c  "yaourt -Syu -a ; echo Done - Press enter to exit; read" '``
 
-## pacaur
+### pacaur
 * Check command : ``/bin/sh -c "/usr/bin/checkupdates && /usr/bin/pacaur -Qqu -a"``
 * Update command : ``gnome-terminal -e 'sh -c  "pacaur -Syu ; echo Done - Press enter to exit; read" '``
 * Update command (with terminator) : ``terminator -e 'pacaur -Syu ; echo Done - Press enter to exit; read '``
+
+### aurman
+* Check command : ``/bin/sh -c "/usr/bin/checkupdates && /usr/bin/aurman -Qqu -a"``
+* Update command : ``gnome-terminal -e 'sh -c "aurman -Syu ; echo Done - Press enter to exit; read" '``
+* Update command (with terminator) : ``terminator -e 'aurman -Syu ; echo Done - Press enter to exit; read '``
 
 ## Support for other distros than Arch
 
