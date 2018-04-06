@@ -16,7 +16,7 @@
 * Update command (with terminator) : ``terminator -e 'pacaur -Syu ; echo Done - Press enter to exit; read '``
 
 ### aurman
-* Check command : ``/bin/sh -c "/usr/bin/checkupdates && /usr/bin/aurman -Qqu -a"``
+* Check command : ``/bin/sh -c "/usr/bin/checkupdates && /usr/bin/aurman -Qqu"``
 * Update command : ``gnome-terminal -e 'sh -c "aurman -Syu ; echo Done - Press enter to exit; read" '``
 * Update command (with terminator) : ``terminator -e 'aurman -Syu ; echo Done - Press enter to exit; read '``
 
