@@ -20,6 +20,11 @@
 * Update command : ``gnome-terminal -e 'sh -c "aurman -Syu ; echo Done - Press enter to exit; read" '``
 * Update command (with terminator) : ``terminator -e 'aurman -Syu ; echo Done - Press enter to exit; read '``
 
+### trizen
+* Check command : ``/bin/sh -c "/usr/bin/checkupdates && /usr/bin/trizen -Qqu -a"``
+* Update command : ``gnome-terminal -e 'sh -c  "trizen -Syu ; echo Done - Press enter to exit; read" '``
+* Update command (with terminator) : ``terminator -e 'trizen -Syu ; echo Done - Press enter to exit; read '``
+
 ## Support for other distros than Arch
 
 To be completed __(help wanted)__
