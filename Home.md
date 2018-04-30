@@ -25,6 +25,10 @@
 * Update command : ``gnome-terminal -e 'sh -c  "trizen -Syu ; echo Done - Press enter to exit; read" '``
 * Update command (with terminator) : ``terminator -e 'trizen -Syu ; echo Done - Press enter to exit; read '``
 
+### yay
+* Check command : ``/bin/sh -c "/usr/bin/yay -Qqu --color never | sed 's/Get.*//'"``
+* Update command : ``gnome-terminal -e 'sh -c "yay ; echo Done - Press enter to exit; read" '``
+
 ## Support for other distros than Arch
 
 To be completed __(help wanted)__
