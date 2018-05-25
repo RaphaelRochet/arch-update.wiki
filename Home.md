@@ -7,7 +7,7 @@
 ## Add AUR Support
 
 ### yaourt
-* Check command : ``/bin/sh -c "(/usr/bin/checkupdates; /usr/bin/yaourt -Qqu -a) | sort -u -t' ' -k1,1"``
+* Check command : ``/bin/sh -c "(/usr/bin/checkupdates; /usr/bin/yaourt -Qu -a | cut -c 5-) | sort -u -t' ' -k1,1"``
 * Update command : ``gnome-terminal -e 'sh -c  "yaourt -Syu -a ; echo Done - Press enter to exit; read" '``
 
 ### pacaur
