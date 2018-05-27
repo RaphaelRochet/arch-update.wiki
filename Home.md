@@ -8,11 +8,11 @@
 
 ### yaourt
 * Check command : ``/bin/sh -c "(/usr/bin/checkupdates; /usr/bin/yaourt -Qu -a | cut -c 5-) | sort -u -t' ' -k1,1"``
-* Update command : ``gnome-terminal -e 'sh -c  "yaourt -Syu -a ; echo Done - Press enter to exit; read" '``
+* Update command : ``gnome-terminal -- sh -c  "yaourt -Syua ; yaourt -C ; echo Done - Press enter to exit; read" ``
 
 ### pacaur
 * Check command : ``/bin/sh -c "/usr/bin/checkupdates && /usr/bin/pacaur -Qqu -a"``
-* Update command : ``gnome-terminal -e 'sh -c  "pacaur -Syu ; echo Done - Press enter to exit; read" '``
+* Update command : ``gnome-terminal -- sh -c  "pacaur -Syu ; echo Done - Press enter to exit; read" ``
 * Update command (with terminator) : ``terminator -e 'pacaur -Syu ; echo Done - Press enter to exit; read '``
 
 ### aurman
