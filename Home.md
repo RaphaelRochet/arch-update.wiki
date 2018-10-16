@@ -29,6 +29,12 @@
 * Check command : ``/bin/sh -c "/usr/bin/checkupdates && /usr/bin/yay -Qqu --color never | sed 's/Get .*//'"``
 * Update command : ``gnome-terminal -e 'sh -c "yay ; echo Done - Press enter to exit; read" '``
 
+## Add Flatpak Support
+* Check command :  `/bin/sh -c "/usr/bin/checkupdates; /usr/bin/flatpak update | grep -Ev '^Looking for updates|^Updating in |Is this ok'"`
+* Update command : `gnome-terminal -e 'sh -c  "sudo pacman -Syu; flatpak update; echo Done - Press enter to exit; read" '`
+
+To auto refresh the flatpak check after an update an empty file with user permissions can be used in the pacman local directory path. I.e `gnome-terminal -e 'sh -c  "sudo pacman -Syu; flatpak update; touch /var/lib/pacman/local/flatpak-arch-update; echo Done - Press enter to exit; read" '`
+
 ## Support for other distros than Arch
 
 To be completed __(help wanted)__
