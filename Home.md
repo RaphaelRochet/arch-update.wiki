@@ -26,7 +26,7 @@
 * Update command (with terminator) : ``terminator -e 'trizen -Syu ; echo Done - Press enter to exit; read '``
 
 ### yay
-* Check command : ``/bin/sh -c "/usr/bin/checkupdates && /usr/bin/yay -Qqu --color never | sed 's/Get .*//'"``
+* Check command : ``/bin/sh -c "(/usr/bin/checkupdates && /usr/bin/yay -Qqu --color never | sed 's/Get .*//') | sort -u -t' ' -k1,1"``
 * Update command : ``gnome-terminal -e 'sh -c "yay ; echo Done - Press enter to exit; read" '``
 
 ## Add Flatpak Support
