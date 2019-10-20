@@ -11,22 +11,22 @@
 * Update command : ``gnome-terminal -- sh -c  "yaourt -Syua ; yaourt -C ; echo Done - Press enter to exit; read" ``
 
 ### pacaur
-* Check command : ``/bin/sh -c "/usr/bin/checkupdates && /usr/bin/pacaur -Qqu -a"``
+* Check command : ``/bin/sh -c "/usr/bin/checkupdates; /usr/bin/pacaur -Qqu -a"``
 * Update command : ``gnome-terminal -- sh -c  "pacaur -Syu ; echo Done - Press enter to exit; read" ``
 * Update command (with terminator) : ``terminator -e 'pacaur -Syu ; echo Done - Press enter to exit; read '``
 
 ### aurman
-* Check command : ``/bin/sh -c "/usr/bin/checkupdates && /usr/bin/aurman -Qqu"``
+* Check command : ``/bin/sh -c "/usr/bin/checkupdates; /usr/bin/aurman -Qqu"``
 * Update command : ``gnome-terminal -e 'sh -c "aurman -Syu ; echo Done - Press enter to exit; read" '``
 * Update command (with terminator) : ``terminator -e 'aurman -Syu ; echo Done - Press enter to exit; read '``
 
 ### trizen
-* Check command : ``/bin/sh -c "/usr/bin/checkupdates && /usr/bin/trizen -Qqu -a"``
+* Check command : ``/bin/sh -c "/usr/bin/checkupdates; /usr/bin/trizen -Qqu -a"``
 * Update command : ``gnome-terminal -e 'sh -c  "trizen -Syu ; echo Done - Press enter to exit; read" '``
 * Update command (with terminator) : ``terminator -e 'trizen -Syu ; echo Done - Press enter to exit; read '``
 
 ### yay
-* Check command : ``/bin/sh -c "(/usr/bin/checkupdates && /usr/bin/yay -Qqu --color never | sed 's/Get .*//') | sort -u -t' ' -k1,1"``
+* Check command : ``/bin/sh -c "(/usr/bin/checkupdates; /usr/bin/yay -Qqu --color never | sed 's/Get .*//') | sort -u -t' ' -k1,1"``
 * Update command : ``gnome-terminal -e 'sh -c "yay ; echo Done - Press enter to exit; read" '``
 
 ## Add Flatpak Support
