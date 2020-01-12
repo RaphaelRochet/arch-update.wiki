@@ -29,6 +29,11 @@
 * Check command : ``/bin/sh -c "(/usr/bin/checkupdates; /usr/bin/yay -Qqu --color never | sed 's/Get .*//') | sort -u -t' ' -k1,1"``
 * Update command : ``gnome-terminal -e 'sh -c "yay ; echo Done - Press enter to exit; read" '``
 
+### aurutils
+
+* Check command : `/bin/sh -c "/usr/bin/checkupdates; /usr/bin/aur repo -d customrepo --list | /usr/bin/aur vercmp && /usr/bin/pacman -Qm | /usr/bin/aur vercmp"`
+* Update command : `gnome-terminal -e 'sh -c  "/usr/bin/grep -Fxf <(/usr/bin/pacman -Qq) <(/usr/bin/pacman -Slq custom) > ~/installed.txt && /usr/bin/xargs -a ~/installed.txt /usr/bin/aur sync repo -d customrepo && sudo pacman -Syu ; echo Done - Press enter to exit; read" '`
+
 ## Add Flatpak Support
 * Check command :  `/bin/sh -c "/usr/bin/checkupdates; /usr/bin/flatpak remote-ls --columns=application -a --updates"`
 * Update command : `gnome-terminal -e 'sh -c  "sudo pacman -Syu; flatpak update; echo Done - Press enter to exit; read" '`
