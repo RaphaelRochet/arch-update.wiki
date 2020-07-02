@@ -32,7 +32,7 @@
 ### aurutils
 
 * Check command : `/bin/sh -c "/usr/bin/checkupdates; /usr/bin/aur repo -d customrepo --list | /usr/bin/aur vercmp && /usr/bin/pacman -Qm | /usr/bin/aur vercmp"`
-* Update command : `gnome-terminal -e 'bash -c  "sudo pacman -Syu && grep -Fxf <(pacman -Qq) <(pacman -Slq custom) > ~/installed.txt && xargs -a ~/installed.txt aur sync repo -d custom ; echo Done - Press enter to exit; read" '`
+* Update command : `gnome-terminal -e 'bash -c  "sudo pacman -Syu && /usr/bin/grep -Fxf <(/usr/bin/pacman -Qq) <(/usr/bin/pacman -Slq custom) > ~/installed.txt && /usr/bin/xargs -a ~/installed.txt /usr/bin/aur sync repo -d custom; echo Done - Press enter to exit; read" '`
 
 ## Add Flatpak Support
 * Check command :  `/bin/sh -c "/usr/bin/checkupdates; /usr/bin/flatpak remote-ls --columns=application -a --updates"`
