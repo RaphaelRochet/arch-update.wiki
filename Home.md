@@ -29,6 +29,10 @@
 * Check command : ``/bin/sh -c "(/usr/bin/checkupdates; /usr/bin/yay -Qqu --color never | sed 's/Get .*//') | sort -u -t' ' -k1,1"``
 * Update command : ``gnome-terminal -e 'sh -c "yay ; echo Done - Press enter to exit; read" '``
 
+### pikaur
+* Check command : ``/bin/sh -c "/usr/bin/checkupdates; /usr/bin/pikaur -Qqua 2>/dev/null"``
+* Update command : ``gnome-terminal -e 'sh -c  "pikaur -Syu ; echo Done - Press enter to exit; read" '``
+
 ### aurutils
 
 * Check command : `/bin/sh -c "/usr/bin/checkupdates; /usr/bin/aur repo -d customrepo --list | /usr/bin/aur vercmp && /usr/bin/pacman -Qm | /usr/bin/aur vercmp"`
