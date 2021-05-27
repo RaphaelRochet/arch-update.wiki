@@ -47,7 +47,7 @@ To auto refresh the flatpak check after an update an empty file with user permis
 ## Support for other distros than Arch
 
 ## Fedora / Redhat (DNF)
-* Check update command - `/bin/bash -c "/usr/bin/dnf check-update --refresh -yq | grep -Po '^[^\s]+\s+\d[^\s]+'"`
+* Check update command - `/bin/bash -c "/usr/bin/dnf check-update --refresh -yq | tail -n +2 "`
 * Update command - `/usr/bin/gnome-terminal -e "sudo dnf upgrade"`
 * Open Package Manager - `gnome-software --mode updates`
 
