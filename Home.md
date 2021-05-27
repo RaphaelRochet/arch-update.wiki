@@ -55,7 +55,7 @@ Single command to load settings:
 ```bash
 dconf load /org/gnome/shell/extensions/ << EOF
 [arch-update]
-check-cmd="/bin/bash -c \"/usr/bin/dnf check-update --refresh -yq | grep -Po '^[^\\s]+\\s+\\d[^\\s]+'\""
+check-cmd='/bin/bash -c "/usr/bin/dnf check-update --refresh -yq | tail -n +2 "'
 package-manager='gnome-software --mode updates'
 update-cmd='/usr/bin/gnome-terminal -e "sudo dnf upgrade"'
 EOF
