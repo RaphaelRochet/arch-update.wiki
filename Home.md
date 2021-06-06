@@ -47,7 +47,7 @@ To auto refresh the flatpak check after an update an empty file with user permis
 ## Support for other distros than Arch
 
 ## Fedora / Redhat (DNF)
-* Check update command - `/bin/bash -c "/usr/bin/dnf check-update --refresh -yq | tail -n +2 "`
+* Check update command - `/bin/bash -c "/usr/bin/dnf check-update --refresh -yq | tail -n +2  | grep -E 'x86_64|i686|noarch' | awk '{print $1}'"`
 * Update command - `/usr/bin/gnome-terminal -e "sudo dnf upgrade"`
 * Open Package Manager - `gnome-software --mode updates`
 
@@ -55,7 +55,7 @@ Single command to load settings:
 ```bash
 dconf load /org/gnome/shell/extensions/ << EOF
 [arch-update]
-check-cmd='/bin/bash -c "/usr/bin/dnf check-update --refresh -yq | tail -n +2 "'
+check-cmd="/bin/bash -c \"/usr/bin/dnf check-update --refresh -yq | tail -n +2  | grep -E 'x86_64|i686|noarch' | awk '{print $1}'\""
 package-manager='gnome-software --mode updates'
 update-cmd='/usr/bin/gnome-terminal -e "sudo dnf upgrade"'
 EOF
