@@ -6,6 +6,11 @@
 
 ## Add AUR Support
 
+### paru
+* Check command : ``/bin/sh -c "/usr/bin/checkupdates; /usr/bin/paru -Qua"``
+* Update command : ``gnome-terminal -e 'sh -c  "paru; echo Done - Press enter to exit; read" '``
+* Update command (with terminator) : ``terminator -e 'paru; echo Done - Press enter to exit; read '``
+
 ### yaourt
 * Check command : ``/bin/sh -c "(/usr/bin/checkupdates; /usr/bin/yaourt -Qu -a | cut -c 5-) | sort -u -t' ' -k1,1"``
 * Update command : ``gnome-terminal -- sh -c  "yaourt -Syua ; yaourt -C ; echo Done - Press enter to exit; read" ``
