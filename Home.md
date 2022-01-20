@@ -1,8 +1,8 @@
 # Command line examples for arch-update
 
-## Defaults
+## Defaults (updated 2022-01)
 * Check command : ``/usr/bin/checkupdates``
-* Update command : ``gnome-terminal -e 'sh -c  "sudo pacman -Syu ; echo Done - Press enter to exit; read" '``
+* Update command : ``gnome-terminal -- sh -c  "sudo pacman -Syu ; echo Done - Press enter to exit; read" ``
 
 ## Add AUR Support
 
