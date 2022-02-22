@@ -6,6 +6,11 @@
 
 ## Add AUR Support
 
+### pamac
+* Check command : ``pamac checkupdates -aq``
+* Update command : ``gnome-terminal -e 'sh -c  "pamac-manager --updates" '``
+
+
 ### paru
 * Check command : ``/bin/sh -c "/usr/bin/checkupdates; /usr/bin/paru -Qua"``
 * Update command : ``gnome-terminal -e 'sh -c  "paru; echo Done - Press enter to exit; read" '``
