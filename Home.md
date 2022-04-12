@@ -38,6 +38,7 @@
 ### yay
 * Check command : ``/bin/sh -c "(/usr/bin/checkupdates; /usr/bin/yay -Qqu --color never | sed 's/Get .*//') | sort -u -t' ' -k1,1"``
 * Update command : ``gnome-terminal -e 'sh -c "yay ; echo Done - Press enter to exit; read" '``
+* Update command (Gnome 42) : ``gnome-terminal -- sh -c "yay ; echo Done - Press enter to exit; read"``
 
 ### pikaur
 * Check command : ``/bin/sh -c "/usr/bin/checkupdates; /usr/bin/pikaur -Qqua 2>/dev/null"``
