@@ -4,6 +4,11 @@
 * Check command : ``/usr/bin/checkupdates``
 * Update command : ``gnome-terminal -- sh -c  "sudo pacman -Syu ; echo Done - Press enter to exit; read" ``
 
+## Gnome 42 Console
+
+* Check command : ``/usr/bin/checkupdates``
+* Update command : `` kgx -e '/bin/sh -c "sudo pacman -Syu ; echo Done - Press enter to exit; read _" '``
+
 ## Add AUR Support
 
 ### pamac
