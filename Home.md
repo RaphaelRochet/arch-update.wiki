@@ -13,12 +13,12 @@
 
 ### pamac
 * Check command : ``pamac checkupdates -aq``
-* Update command : ``gnome-terminal -e 'sh -c  "pamac-manager --updates" '``
+* Update command : ``gnome-terminal -- sh -c  "pamac-manager --updates" ``
 
 
 ### paru
 * Check command : ``/bin/sh -c "/usr/bin/checkupdates; /usr/bin/paru -Qua"``
-* Update command : ``gnome-terminal -e 'sh -c  "paru; echo Done - Press enter to exit; read" '``
+* Update command : ``gnome-terminal -- sh -c  "paru; echo Done - Press enter to exit; read" ``
 * Update command (with terminator) : ``terminator -e 'paru; echo Done - Press enter to exit; read '``
 
 ### yaourt
@@ -32,27 +32,27 @@
 
 ### aurman
 * Check command : ``/bin/sh -c "/usr/bin/checkupdates; /usr/bin/aurman -Qqu"``
-* Update command : ``gnome-terminal -e 'sh -c "aurman -Syu ; echo Done - Press enter to exit; read" '``
-* Update command (with terminator) : ``terminator -e 'aurman -Syu ; echo Done - Press enter to exit; read '``
+* Update command : ``gnome-terminal -- sh -c "aurman -Syu ; echo Done - Press enter to exit; read" ``
+* Update command (with terminator) : ``terminator -e 'aurman -Syu ; echo Done - Press enter to exit; read'``
 
 ### trizen
 * Check command : ``/bin/sh -c "/usr/bin/checkupdates; /usr/bin/trizen -Qqu -a"``
-* Update command : ``gnome-terminal -e 'sh -c  "trizen -Syu ; echo Done - Press enter to exit; read" '``
-* Update command (with terminator) : ``terminator -e 'trizen -Syu ; echo Done - Press enter to exit; read '``
+* Update command : ``gnome-terminal -- sh -c  "trizen -Syu ; echo Done - Press enter to exit; read" ``
+* Update command (with terminator) : ``terminator -e 'trizen -Syu ; echo Done - Press enter to exit; read'``
 
 ### yay
 * Check command : ``/bin/sh -c "(/usr/bin/checkupdates; /usr/bin/yay -Qqu --color never | sed 's/Get .*//') | sort -u -t' ' -k1,1"``
-* Update command : ``gnome-terminal -e 'sh -c "yay ; echo Done - Press enter to exit; read" '``
+* Update command : ``gnome-terminal -- sh -c "yay ; echo Done - Press enter to exit; read"``
 * Update command (Gnome 42) : ``gnome-terminal -- sh -c "yay ; echo Done - Press enter to exit; read"``
 
 ### pikaur
 * Check command : ``/bin/sh -c "/usr/bin/checkupdates; /usr/bin/pikaur -Qqua 2>/dev/null"``
-* Update command : ``gnome-terminal -e 'sh -c  "pikaur -Syu ; echo Done - Press enter to exit; read" '``
+* Update command : ``gnome-terminal -- sh -c  "pikaur -Syu ; echo Done - Press enter to exit; read"``
 
 ### aurutils
 
 * Check command : `/bin/sh -c "/usr/bin/checkupdates; /usr/bin/aur repo -d customrepo --list | /usr/bin/aur vercmp && /usr/bin/pacman -Qm | /usr/bin/aur vercmp"`
-* Update command : `gnome-terminal -- bash -c  "sudo pacman -Syu && /usr/bin/grep -Fxf <(/usr/bin/pacman -Qq) <(/usr/bin/pacman -Slq customrepo) > ~/installed.txt && /usr/bin/xargs -a ~/installed.txt /usr/bin/aur sync repo -d customrepo; echo Done - Press enter to exit; read" `
+* Update command : `gnome-terminal -- bash -c  "sudo pacman -Syu && /usr/bin/grep -Fxf <(/usr/bin/pacman -Qq) <(/usr/bin/pacman -Slq customrepo) > ~/installed.txt && /usr/bin/xargs -a ~/installed.txt /usr/bin/aur sync repo -d customrepo; echo Done - Press enter to exit; read"`
 
 ## Add Flatpak Support
 * Check command :  `/bin/sh -c "/usr/bin/checkupdates; /usr/bin/flatpak remote-ls --columns=application -a --updates"`
