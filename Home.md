@@ -72,6 +72,7 @@ dconf load /org/gnome/shell/extensions/ << EOF
 [arch-update]
 check-cmd="/bin/bash -c \"/usr/bin/dnf check-update --refresh -yq | tail -n +2  | grep -E 'x86_64|i686|noarch' | awk '{print $1}' ; /usr/bin/flatpak remote-ls --columns=application -a --updates\""
 package-manager='gnome-software --mode updates'
+disable-parsing=true
 pacman-dir=''
 update-cmd='/usr/bin/gnome-terminal -e "sudo dnf upgrade ; /usr/bin/flatpak update; sleep 10" '
 EOF
