@@ -51,8 +51,8 @@
 
 ### aurutils
 
-* Check command : `/bin/sh -c "/usr/bin/checkupdates; /usr/bin/aur repo -d customrepo --list | /usr/bin/aur vercmp && /usr/bin/pacman -Qm | /usr/bin/aur vercmp"`
-* Update command : `gnome-terminal -- bash -c  "sudo pacman -Syu && /usr/bin/grep -Fxf <(/usr/bin/pacman -Qq) <(/usr/bin/pacman -Slq customrepo) > ~/installed.txt && /usr/bin/xargs -a ~/installed.txt /usr/bin/aur sync repo -d customrepo; echo Done - Press enter to exit; read"`
+* Check command : `/bin/sh -c "/usr/bin/checkupdates; /usr/bin/aur repo -d customrepo --upgrades"`
+* Update command : `gnome-terminal -- bash -c "sudo pacman -Syu  && aur sync -d customrepo $(paclist aurpkgs | awk '{print $1}'); echo Done - Press enter to exit; read _"`
 
 ## Add Flatpak Support
 * Check command :  `/bin/sh -c "/usr/bin/checkupdates; /usr/bin/flatpak remote-ls --columns=application -a --updates"`
