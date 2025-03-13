@@ -15,15 +15,10 @@
 * Check command : ``pamac checkupdates -aq``
 * Update command : ``gnome-terminal -- sh -c  "pamac-manager --updates" ``
 
-
 ### paru
 * Check command : ``/bin/sh -c "/usr/bin/checkupdates; /usr/bin/paru -Qua"``
 * Update command : ``gnome-terminal -- sh -c  "paru; echo Done - Press enter to exit; read" ``
 * Update command (with terminator) : ``terminator -e 'paru; echo Done - Press enter to exit; read '``
-
-### yaourt
-* Check command : ``/bin/sh -c "(/usr/bin/checkupdates; /usr/bin/yaourt -Qu -a | cut -c 5-) | sort -u -t' ' -k1,1"``
-* Update command : ``gnome-terminal -- sh -c  "yaourt -Syua ; yaourt -C ; echo Done - Press enter to exit; read" ``
 
 ### pacaur
 * Check command : ``/bin/sh -c "/usr/bin/checkupdates; /usr/bin/pacaur -Qqu -a"``
