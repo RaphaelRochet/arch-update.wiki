@@ -48,7 +48,31 @@
 
 * Check command : `/bin/sh -c "/usr/bin/checkupdates; /usr/bin/aur repo -d customrepo --upgrades"`
 * Update command : `gnome-terminal -- bash -c "sudo pacman -Syu  && aur sync -d customrepo $(paclist aurpkgs | awk '{print $1}'); echo Done - Press enter to exit; read _"`
+* Check command to show updates only when a new kernel package (`linux`/`linux-lts`) update is available:
+```
+/bin/sh -c '
+updates="$(
+  /usr/bin/checkupdates
+  /usr/bin/aur repo -d customrepo --upgrades
+)"
 
+grep -qE "^(linux|linux-lts) " <<< "$updates" &&
+echo "$updates"
+'
+```
+* Check command to show updates only when a new kernel _and_ `nvidia` drivers are available:
+```
+/bin/sh -c '
+updates="$(
+  /usr/bin/checkupdates
+  /usr/bin/aur repo -d aurpkgs --upgrades
+)"
+
+grep -qE "^(linux(-(lts|zen|hardened))?) " <<< "$updates" &&
+grep -qE "^(nvidia(-(lts|dkms|utils))?|nvidia-open(-(lts|dkms|beta))?) " <<< "$updates" &&
+echo "$updates"
+'
+```
 ## Add Flatpak Support
 * Check command :  `/bin/sh -c "/usr/bin/checkupdates; /usr/bin/flatpak remote-ls --columns=application -a --updates"`
 * Update command : `gnome-terminal -e 'sh -c  "sudo pacman -Syu; flatpak update; echo Done - Press enter to exit; read" '`
