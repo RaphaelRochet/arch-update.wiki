@@ -65,7 +65,7 @@ echo "$updates"
 /bin/sh -c '
 updates="$(
   /usr/bin/checkupdates
-  /usr/bin/aur repo -d aurpkgs --upgrades
+  /usr/bin/aur repo -d customrepo --upgrades
 )"
 
 grep -qE "^(linux(-(lts|zen|hardened))?) " <<< "$updates" &&
