@@ -68,8 +68,9 @@ updates="$(
   /usr/bin/aur repo -d customrepo --upgrades
 )"
 
-grep -qE "^(linux(-(lts|zen|hardened))?) " <<< "$updates" &&
-grep -qE "^(nvidia(-(lts|dkms|utils))?|nvidia-open(-(lts|dkms|beta))?) " <<< "$updates" &&
+grep -qE "^linux(-(lts|zen|hardened))? " <<< "$updates" &&
+grep -qE "^(nvidia(-(lts|dkms))?|nvidia-open(-(lts|dkms|beta))?) " <<< "$updates" &&
+grep -q "^nvidia-utils " <<< "$updates" &&
 echo "$updates"
 '
 ```
