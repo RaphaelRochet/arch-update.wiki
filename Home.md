@@ -9,7 +9,7 @@
 * Check command : ``/usr/bin/checkupdates``
 * Update command : ``kgx -e '/bin/sh -c "sudo pacman -Syu ; echo Done - Press enter to exit; read _" '``
 
-## Ghostty (>1.2)
+## Ghostty (≥1.2)
 
 * Update command : ``ghostty --initial-command="sudo pacman -Syyu ; echo Done - Press enter to exit; read"``
 
