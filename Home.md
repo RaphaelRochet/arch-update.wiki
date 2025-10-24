@@ -51,7 +51,7 @@
 ### aurutils
 
 * Check command : `/bin/sh -c "/usr/bin/checkupdates; /usr/bin/aur repo -d customrepo --upgrades"`
-* Update command : `gnome-terminal -- bash -c "sudo pacman -Syu  && aur sync -d customrepo $(paclist aurpkgs | awk '{print $1}'); echo Done - Press enter to exit; read _"`
+* Update command : `gnome-terminal -- bash -ic 'sudo pacman -Syu; updates=$(aur repo -d customrepo --upgrades | awk "{print \$1}"); [ -n "$updates" ] && aur sync -d customrepo --noconfirm --keep-going=2 $updates; echo "Done - Press enter to exit"; read _'`
 * Check command to show updates only when a new kernel package (`linux`/`linux-lts`) update is available:
 ```
 /bin/sh -c '
