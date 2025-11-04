@@ -13,6 +13,10 @@
 
 * Update command : ``ghostty --initial-command="sudo pacman -Syyu ; echo Done - Press enter to exit; read"``
 
+## ddterm
+
+* Update command : ``com.github.amezin.ddterm -- /bin/sh -c "sudo pacman -Syu ; echo Done - Press enter to exit; read _"``
+
 ## Add AUR Support
 
 ### pamac
