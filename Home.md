@@ -17,6 +17,8 @@
 
 * Update command : ``com.github.amezin.ddterm -- /bin/sh -c "sudo pacman -Syu ; echo Done - Press enter to exit; read _"``
 
+If you installed the extension from [extensions.gnome.org](), make sure to append `~/.local/share/gnome-shell/extensions/ddterm@amezin.github.com/bin` to your `PATH` environment variable. Or you may prepend the location to `com.github.amezin.ddterm ...` in the command.
+
 ## Add AUR Support
 
 ### pamac
